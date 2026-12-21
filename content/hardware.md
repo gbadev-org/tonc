@@ -87,7 +87,7 @@ This section lists the various memory areas. It's basically a summary of the [GB
       <tr>
         <th>System ROM</th>
         <td><code>0000:0000</code></td>
-        <td><code>0000:03FF</code></td>
+        <td><code>0000:3FFF</code></td>
         <td>16 KB</td>
         <td>32 bit</td>
         <td>Bios memory. You can execute it, but not read it (i.o.w, touch, don't look)</td>
